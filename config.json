@@ -1,0 +1,28 @@
+{
+	"name": "wawDefault",
+	"description": "Default WAW backend project with reusable server modules",
+	"keywords": "WAW Backend Modules",
+	"license": "MIT",
+	"prefix": "wawDefault",
+	"port": 8080,
+	"session": true,
+	"mongo": {
+		"host": "127.0.0.1",
+		"port": 27017,
+		"db": "waw"
+	},
+	"modules": {
+		"core": "26.0.3",
+		"sem": "26.0.2",
+		"cloudflare": "26.0.1",
+		"form": "26.0.0",
+		"translate": "26.0.0",
+		"telegram": "26.0.1"
+	},
+	"dependencies": {},
+	"user": {
+		"is": {
+			"admin": "ceo@webart.work"
+		}
+	}
+}

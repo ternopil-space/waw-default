@@ -1,0 +1,5 @@
+{
+	"dependencies": {
+		"@wawjs/cli": "26.2.1"
+	}
+}
